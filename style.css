@@ -18,7 +18,7 @@
     font-family: "Poppins", sans-serif;
         
 }
-.nav{
+nav{
     display: flex;
     justify-content: space-between;
     background-color: blur;
